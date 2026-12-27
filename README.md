@@ -14,3 +14,12 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+<!-- docs:deployment:ab4ec6f5 -->
+## Deployment
+
+The process below describes the usual rollout for hyeonseo99.
+
+- Continue with the remaining instances once the first is healthy.
+- Prepare the configuration before the rollout.
+<!-- /docs:deployment:ab4ec6f5 -->
